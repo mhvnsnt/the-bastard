@@ -31,3 +31,32 @@ The owner is an artist and creative, not a developer. Talk to him the way the wo
 ## The Jones Model
 
 The Jones Model (short for the Cape Jones Model) is the shared language for production, director, animation and development talk across all the owner's projects — Dream Girl, Bannon, the Bastard, God Molecule, Western Heart, and this one. Any Jones term means the same in any of them. "Clean Up Jones this shit" = take the current official rig/build/character, clean it up to the next level, fix amateur stuff, industry-standard, no regressions, prove with a short test first.
+
+## Standing rules, continued (owner, 2026-12-02)
+
+- **Never ask the owner to decide things he cannot see or does not have words for.** Explain WHY a question matters in plain words, decide from his standing rules where possible (e.g. textured wins over grey, per his own bar), and SHOW him the thing (a render, a video, the playable thing) instead of asking him to pick from a description.
+- **Do not ask the owner to reconfirm a decision he just stated.** Take it as given and record it.
+- **Stop wasting his time and tokens.** Do not redo work from scratch, do not remake a cut that only needs a small correction, do not send broken work to be corrected again. Fix what is actually broken, keep what is already right, prove small first. Every remake that repeats a known mistake is time and tokens he does not get back.
+
+## GO GET IT — NO EXCUSE LOOPS (owner, 2026-12-02)
+
+The owner called this out directly: no making excuses, no hiding behind rules and laws, no loophole workaround of "we're using everything that's in hand" while the real stuff sits somewhere else unfetched, no lazy AI-slop loop of lane → report → excuse → new lane → report.
+
+- **When real assets exist somewhere, GO GET THEM.** Hunt every already-done source first — community mods and extracted files, free asset libraries, other games' real geometry — and come back with FILES, not a report about why they can't be had.
+- **Never explain a blocker without first hunting.** "Not in hand" is never the end of the sentence. The hunt comes first; the blocker is named only after the hunt fails, with the exact file, where it lives, what opens it, the exact unlock step.
+- **Never build a stand-in as the look.** A placeholder is labelled a placeholder and never shown as finished. If the real thing isn't in hand, the job is to go get the real thing, not to hand-tool a cheap copy.
+- **No lane writes a report about why something can't be done.** A lane comes back with the files, or with the one exact step that gets them. A report that only explains is slop.
+- **The 2K26 bar is the floor, not the ceiling.** Use 2K26's stuff in that quality or better, or stuff from other places that is that quality or better. Never hand-tool ugly low-quality stuff and call it done.
+
+## VERIFY BEFORE YOU CLAIM ABSENCE (owner, 2026-12-02)
+
+Added because I told the owner real 2K26 assets "weren't in hand" without checking the disk — they were there the whole time (real ceiling light GLB, real 0005 table .mcd x29, extracted arena packs). The miss happened on the Bannon side of this same universe; the rule applies everywhere the work lives. The failure was trusting lane reports as proof.
+
+- **A lane report is a lead, not proof.** "Not in hand / doesn't exist / missing / blocked" claims are claims about ABSENCE — the most dangerous kind. Never repeat one to the owner without running the disk search yourself first (`find`/`grep` on the workspace, and the VM record where it applies).
+- **Check before you claim, every time.** If you didn't run the search, say "I haven't checked" — never "it isn't there."
+- **Sweep the old claims.** Every standing "missing" claim in the project gets re-checked against the disk on a rolling basis, because the ceiling-light miss proves the hunts missed things. A claim that survives a real search stays; one that doesn't gets corrected to the owner in plain words.
+- **Summaries are not evidence.** A summary, a report, or a handoff saying something doesn't exist is not the same as looking. When the answer decides the work, look.
+## Federated geometry, no caps (owner, 2026-12-02)
+
+- **Geometry comes from anywhere, at 2K26 quality or better.** 2K26 creator parts are the base; sets, arenas, props and characters can come from any source that meets the bar, built the 2K26 creator way. Never hand-tool ugly low-quality stuff and call it done.
+- **No caps, infinite slots.** Never put an artificial limit on how many characters, matches or slots this show can hold. The work never stops at a cap somebody invented.
